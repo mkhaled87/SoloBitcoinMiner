@@ -1,0 +1,2 @@
+# Optional dependency for CPU/RAM bars and per-core sparklines in the TUI
+psutil>=5.9.0

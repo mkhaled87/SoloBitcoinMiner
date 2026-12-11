@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solo-bitcoin-miner"
+version = "0.1.0"
+description = "Portable zero-compile-dependency OpenCL GPU and hybrid CPU Bitcoin solo miner"
+readme = "readme.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+tui = ["psutil>=5.9.0"]
+
+[project.scripts]
+solo-btc-miner = "mine:main"
+
+[tool.setuptools]
+py-modules = [
+    "mine",
+    "block_builder",
+    "gpu_opencl",
+    "cpu_miner",
+    "stratum",
+    "rpc_client",
+]
